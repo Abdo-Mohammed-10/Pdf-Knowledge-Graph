@@ -1,0 +1,30 @@
+# neo4j
+# langchain
+# pypdf2
+# openai
+uvicorn[standard]
+fastapi  
+streamlit
+# langchain-experimental
+# langchain_community
+# langchain-openai
+# python-dotenv
+pyvis
+# Core
+neo4j==5.28.1
+openai>=1.30.0
+python-dotenv>=1.0.0
+python-multipart
+# LangChain
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-neo4j>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-core>=0.3.0
+
+# PDF loading
+pypdf>=4.0.0
+
+# Optional: faster PDF parsing
+pdfminer.six>=20221105

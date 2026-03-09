@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Data / PDFs
+data/
+datasets/
+*.pdf
+
+# Neo4j local data 
+neo4j/data/
+neo4j/logs/
+
+# Testing / coverage
+.coverage
+htmlcov/
+
+# Temporary
+tmp/
+temp/
